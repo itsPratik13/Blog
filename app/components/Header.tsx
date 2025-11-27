@@ -2,6 +2,7 @@
 import Image from "next/image";
 import React from "react";
 import { assets } from "@/public/assets";
+import Link from "next/link";
 
 
 
@@ -9,8 +10,11 @@ const Header = () => {
   return (
     <div className="py-5 px-5 md:px-12 lg:px-26">
       {/* logo and get started button  */}
+      
       <div className="flex items-center justify-between">
+      <Link href="/">
         <Image src={assets.logo} height={120} width={120} alt="" />
+        </Link>
         <button className="flex items-center gap-2 font-medium py-1 px-3 border border-solid border-black shadow-[-7px_7px_0px_#000000] hover:bg-black hover:text-white hover:shadow-none cursor-pointer">
           Get Started <Image src={assets.arrow} height={15} width={15} alt="" className="" />
         </button>
